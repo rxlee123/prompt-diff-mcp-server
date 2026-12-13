@@ -26,7 +26,7 @@ docker run --rm -i prompt-diff
 ```
 Configure with an MCP client using stdio:
 ```json
-{"mcpServers":{"prompt-diff":{"command":"docker","args":["run","--rm","-i","ghcr.io/rxlee123/prompt-diff-mcp-server:1.0.0"]}}}
+{"mcpServers":{"prompt-diff":{"command":"docker","args":["run","--rm","-i","ghcr.io/rxlee123/prompt-diff-mcp-server:1.0.1"]}}}
 ```
 A local Python config may use `{"command":"python3","args":["-m","prompt_diff_mcp_server"]}` with `PYTHONPATH` set to `src`. The server accepts newline-delimited JSON-RPC. Tool arguments are inline; no file access is performed.
 
