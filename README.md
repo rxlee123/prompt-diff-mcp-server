@@ -1,0 +1,38 @@
+# Prompt Diff MCP Server
+
+Four offline, zero-runtime-dependency tools for prompt regression checks and structured-output contracts. Python 3.10+, MIT, stdio JSON-RPC.
+
+## Tools
+- `diff_prompt_templates`: placeholder additions/removals, removed constraint lines, Markdown section changes, character counts and whitespace-token estimates.
+- `check_schema_compat`: breaking JSON Schema changes (removed properties, newly required fields, narrowed enum/type/bounds, additionalProperties tightening).
+- `validate_structured_output`: field-path validation for required/type/enum/numeric and string bounds/pattern/items/additionalProperties.
+- `audit_prompt_guardrails`: flags absent untrusted-input boundary, likely credential patterns, unbounded output asks, missing refusal or uncertainty fallback clauses.
+
+All operations are local, deterministic and network-free. This practical JSON Schema subset does not implement `$ref`, combinators, formats, or every draft nuance; guardrail scans are heuristic, not security guarantees.
+
+## Install and run
+```sh
+python3 -m pip install .
+prompt-diff
+# or
+ docker build -t prompt-diff .
+docker run --rm -i prompt-diff
+```
+Configure with an MCP client using stdio:
+```json
+{"mcpServers":{"prompt-diff":{"command":"docker","args":["run","--rm","-i","ghcr.io/rxlee123/prompt-diff-mcp-server:1.0.0"]}}}
+```
+A local Python config may use `{"command":"python3","args":["-m","prompt_diff_mcp_server"]}` with `PYTHONPATH` set to `src`. The server accepts newline-delimited JSON-RPC. Tool arguments are inline; no file access is performed.
+
+## Verify
+```sh
+python3 -m unittest discover -s tests -v
+```
+
+## Distribution and related products
+- [Prompt Diff interactive sandbox](https://rxlee123.github.io/tools/prompt-diff-sandbox.html)
+- [Prompt Diff Core](https://github.com/rxlee123/prompt-diff-core)
+- [5-in-1 Suite — $39](https://rxlee3.gumroad.com/l/qklfjg)
+- Official Registry metadata: [`server.json`](server.json)
+
+Topics: `mcp`, `mcp-server`, `model-context-protocol`, `prompt-engineering`, `prompt-diff`, `json-schema`, `regression-testing`, `guardrails`.

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.rxlee123/prompt-diff-mcp-server",
+  "title": "Prompt Diff",
+  "description": "Offline prompt diffs, schema compatibility, structured output validation, and guardrail audits.",
+  "repository": {"url": "https://github.com/rxlee123/prompt-diff-mcp-server", "source": "github"},
+  "version": "1.0.0",
+  "packages": [{"registryType": "oci", "identifier": "ghcr.io/rxlee123/prompt-diff-mcp-server:1.0.0", "transport": {"type": "stdio"}, "runtimeHint": "docker", "runtimeArguments": [{"type": "positional", "value": "run", "valueHint": "docker-subcommand"}, {"type": "named", "name": "--rm"}, {"type": "named", "name": "-i"}]}]
+}
