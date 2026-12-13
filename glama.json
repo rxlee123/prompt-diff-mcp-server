@@ -1,1 +1,10 @@
-{"name":"Prompt Diff MCP Server","description":"Offline prompt and structured-output regression tools.","repository":"https://github.com/rxlee123/prompt-diff-mcp-server","license":"MIT"}
+{
+  "name": "Prompt Diff MCP Server",
+  "description": "Offline prompt and structured-output regression tools.",
+  "repository": "https://github.com/rxlee123/prompt-diff-mcp-server",
+  "license": "MIT",
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": [
+    "rxlee123"
+  ]
+}
