@@ -2,6 +2,12 @@
 
 Four offline, zero-runtime-dependency tools for prompt regression checks and structured-output contracts. Python 3.10+, MIT, stdio JSON-RPC.
 
+## Glama listing
+
+[![rxlee123/prompt-diff-mcp-server MCP server](https://glama.ai/mcp/servers/rxlee123/prompt-diff-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/rxlee123/prompt-diff-mcp-server)
+
+Deploy or inspect the server from its Glama listing, or try it without installing anything in the [MCP Inspector](https://glama.ai/mcp/inspector).
+
 ## Tools
 - `diff_prompt_templates`: placeholder additions/removals, removed constraint lines, Markdown section changes, character counts and whitespace-token estimates.
 - `check_schema_compat`: breaking JSON Schema changes (removed properties, newly required fields, narrowed enum/type/bounds, additionalProperties tightening).
