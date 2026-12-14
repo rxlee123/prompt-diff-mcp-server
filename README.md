@@ -40,6 +40,7 @@ python3 -m unittest discover -s tests -v
 ```
 
 ## Distribution and related products
+- Check MCP input schemas in the [Structured Output Schema Checker](https://rxlee123.github.io/tools/structured-output-schema-checker.html) or locally with [`json_schema_compat_lint.py`](https://gist.github.com/rxlee123/b2b9a0dd19c0bb231c006f6e4efb915e).
 - [LLM Prompt Diff & Regression Checker](https://rxlee123.github.io/tools/prompt-diff-checker.html) — compare prompts offline in your browser for free, without an MCP client.
 - [Prompt Diff interactive sandbox](https://rxlee123.github.io/tools/prompt-diff-sandbox.html)
 - [Prompt Diff Core](https://github.com/rxlee123/prompt-diff-core)
