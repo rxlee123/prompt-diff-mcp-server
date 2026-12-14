@@ -43,7 +43,8 @@ python3 -m unittest discover -s tests -v
 - [LLM Prompt Diff & Regression Checker](https://rxlee123.github.io/tools/prompt-diff-checker.html) — compare prompts offline in your browser for free, without an MCP client.
 - [Prompt Diff interactive sandbox](https://rxlee123.github.io/tools/prompt-diff-sandbox.html)
 - [Prompt Diff Core](https://github.com/rxlee123/prompt-diff-core)
-- [5-in-1 Suite — $39](https://rxlee3.gumroad.com/l/qklfjg)
+- [PromptDiff Pro Kit — $19](https://rxlee3.gumroad.com/l/xeobr): compare saved runs by case ID and review changes in an offline HTML scorecard.
+- [7-in-1 All-Access Suite — $49](https://rxlee3.gumroad.com/l/memccg): PromptDiff, AgentTrace and everything in the [5-in-1 Suite — $39](https://rxlee3.gumroad.com/l/qklfjg).
 - Official Registry metadata: [`server.json`](server.json)
 
 Topics: `mcp`, `mcp-server`, `model-context-protocol`, `prompt-engineering`, `prompt-diff`, `json-schema`, `regression-testing`, `guardrails`.
