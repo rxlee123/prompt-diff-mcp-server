@@ -16,6 +16,7 @@ dependencies = []
 [project.urls]
 Homepage = "https://rxlee123.github.io/tools/prompt-diff-sandbox.html"
 Repository = "https://github.com/rxlee123/prompt-diff-mcp-server"
+Documentation = "https://github.com/rxlee123/prompt-diff-mcp-server#readme"
 [project.scripts]
 prompt-diff = "prompt_diff_mcp_server.server:main"
 [tool.setuptools.packages.find]
