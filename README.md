@@ -40,6 +40,7 @@ python3 -m unittest discover -s tests -v
 ```
 
 ## Distribution and related products
+- [LLM Prompt Diff & Regression Checker](https://rxlee123.github.io/tools/prompt-diff-checker.html) — compare prompts offline in your browser for free, without an MCP client.
 - [Prompt Diff interactive sandbox](https://rxlee123.github.io/tools/prompt-diff-sandbox.html)
 - [Prompt Diff Core](https://github.com/rxlee123/prompt-diff-core)
 - [5-in-1 Suite — $39](https://rxlee3.gumroad.com/l/qklfjg)
