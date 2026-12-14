@@ -2,6 +2,8 @@
 
 <img src="assets/logo-400.png" alt="Prompt Diff MCP Server logo" width="96" height="96">
 
+**Official MCP Registry:** `io.github.rxlee123/prompt-diff-mcp-server`
+
 Four offline, zero-runtime-dependency tools for prompt regression checks and structured-output contracts. Python 3.10+, MIT, stdio JSON-RPC.
 
 ## Glama listing
